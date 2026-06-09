@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios from 'axios';
 
-const DEFAULT_API_URL = 'http://localhost:4000';
+const DEFAULT_API_URL = 'https://vibecheck-api-4mca.onrender.com';
 
 export const API_BASE_URL = (process.env.EXPO_PUBLIC_VIBECHECK_API_URL || DEFAULT_API_URL).replace(/\/+$/, '');
 
@@ -12,7 +12,7 @@ export function buildApiUrl(path) {
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 15000,
+  timeout: 60000,
   headers: {
     'Content-Type': 'application/json',
   },
