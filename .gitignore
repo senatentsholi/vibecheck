@@ -31,10 +31,24 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
+!.env.example
+
+# local secrets
+config/*.json
 
 # typescript
 *.tsbuildinfo
+
+# local logs and generated notes
+*.log
+webbuild.log
+guide.md
+
+# package manager cache
+.npm-cache/
 
 # generated native folders
 /ios

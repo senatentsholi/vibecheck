@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: vibecheck-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run backend
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: FIREBASE_STORAGE_BUCKET
+        sync: false
